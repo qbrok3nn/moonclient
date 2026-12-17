@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "moonclient",
+  "version": "${version}",
+  "name": "Moon Client",
+  "description": "Moon Client for Minecraft 1.21.1 with ClickGUI and HUD.",
+  "authors": ["Moon"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.moon.MoonClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
